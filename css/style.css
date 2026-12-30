@@ -68,7 +68,6 @@ h4 { font-size: 1.28rem; }
 .centro { text-align: center; }
 h2.centro { max-width: 24ch; margin-inline: auto; }
 .abre { text-wrap: balance; max-width: 56ch; margin: 1rem auto 0; font-size: 1.125rem; }
-.miudo { text-wrap: balance; font-size: .9rem; margin-top: 1.25rem; }
 
 .cinza { background: var(--cinza); }
 .amarelo { background-color: var(--amarelo); color: var(--marinho); }
@@ -170,7 +169,6 @@ mark { color: inherit; background: none; -webkit-box-decoration-break: clone; bo
 }
 .preco-etiqueta strong { font: 800 2.3rem/1.1 var(--titulo); white-space: nowrap; }
 .nota { margin-top: 1.1rem; font-size: .95rem; font-weight: 700; }
-.nota--fina { margin-top: .15rem; font-weight: 600; }
 .rapidos { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; width: 100%; max-width: 34rem; margin-top: 1rem; }
 .rapidos li { display: grid; justify-items: center; align-content: start; gap: .3rem; padding: .65rem .4rem .7rem; background: #fff; border-radius: 6px; font-size: .9rem; font-weight: 800; line-height: 1.2; }
 .rapidos svg { width: 1.15rem; height: 1.15rem; color: var(--verde); }
