@@ -7,7 +7,7 @@
 @font-face {
   font-family: 'Nunito';
   src: url('../fonts/nunito.woff2') format('woff2');
-  font-weight: 200 1000;
+  font-weight: 400 900;
   font-display: swap;
 }
 
@@ -36,6 +36,7 @@ body {
   background: #fff;
 }
 
+picture { display: contents; }
 img { display: block; max-width: 100%; height: auto; }
 ul, ol { list-style: none; padding: 0; }
 a { color: inherit; }

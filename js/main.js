@@ -85,7 +85,8 @@
     document.head.appendChild(s);
   }
 
-  const R = C.rastreamento;
+  /* No próprio computador nada é enviado: as prévias não entram nos relatórios. */
+  const R = emDesenvolvimento ? {} : C.rastreamento;
   if (R.metaPixelId) {
     const fbq = (window.fbq = function () {
       fbq.callMethod ? fbq.callMethod.apply(fbq, arguments) : fbq.queue.push(arguments);
@@ -109,7 +110,8 @@
       'data-utmify-prevent-subids': '',
     });
   }
-  /* Purchase nunca é disparado aqui: quem confirma a venda é o checkout. */
+  /* InitiateCheckout e Purchase são disparados pela plataforma de pagamento.
+     Não repetir aqui, para não contar em dobro. */
   function evento(nome, dados) {
     if (R.metaPixelId) window.fbq('track', nome, dados);
   }
@@ -146,11 +148,6 @@
           : 'As compras ainda não estão abertas. Tente novamente em breve.');
         return;
       }
-      evento('InitiateCheckout', {
-        content_name: C.produto + ' - ' + plano,
-        currency: 'BRL',
-        value: C.precos[plano],
-      });
     });
   });
 
@@ -192,7 +189,11 @@
     $$('[data-ampliar]').forEach((gatilho) => {
       gatilho.addEventListener('click', (e) => {
         e.preventDefault();
-        if (!imagem.getAttribute('src')) imagem.src = gatilho.getAttribute('href');
+        if (!imagem.getAttribute('src')) {
+          const leve = $('source', lightbox);
+          leve.srcset = leve.dataset.srcset;
+          imagem.src = gatilho.getAttribute('href');
+        }
         lightbox.showModal(); /* Escape e retorno do foco são nativos do <dialog> */
         aproximar(false);
       });
@@ -231,8 +232,7 @@
     if (!C.garantia.confirmada) itens.push('Garantia não confirmada (seção oculta)');
     if (!C.suporte.texto || !C.suporte.url) itens.push('Canal de suporte');
     if (!C.fichas.confirmadas) itens.push('Quantidades de fichas são provisórias');
-    if (!R.metaPixelId) itens.push('ID do Meta Pixel');
-    if (!R.utmifyPixelId) itens.push('ID do pixel da UTMify');
+    if (!C.rastreamento.metaPixelId) itens.push('ID do Meta Pixel');
     if (itens.length) {
       const painel = document.createElement('details');
       painel.className = 'pendencias';

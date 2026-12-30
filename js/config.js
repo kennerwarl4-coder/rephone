@@ -4,8 +4,8 @@
    ============================================================ */
 
 /* Links de checkout. Cole o endereço completo, começando com https:// */
-const CHECKOUT_ESSENCIAL_URL = '';
-const CHECKOUT_COMPLETO_URL = '';
+const CHECKOUT_ESSENCIAL_URL = 'https://herogateway.com/c/3MNMCB3X/T8G8MA5R';
+const CHECKOUT_COMPLETO_URL = 'https://herogateway.com/c/Y83GDYG8/8TCREH95';
 
 window.CONFIG = {
   produto: 'Conserta Celular',
@@ -51,12 +51,13 @@ window.CONFIG = {
     },
   },
 
-  /* Nada é carregado enquanto os campos estiverem vazios. */
+  /* Nada é carregado enquanto os campos estiverem vazios, nem quando a página é
+     aberta no próprio computador (para as prévias não entrarem nos relatórios).
+     Ao trocar o pixel, troque também o número no <noscript> do index.html. */
   rastreamento: {
-    metaPixelId: '',
+    metaPixelId: '1855322235513408',
     utmifyPixelId: '',
-    /* Script de UTMs da UTMify. A página já repassa os parâmetros ao checkout
-       sozinha; ligue apenas se a UTMify pedir. */
-    utmifyScriptUtms: false,
+    /* Script de UTMs da UTMify (scripts/utms/latest.js). */
+    utmifyScriptUtms: true,
   },
 };

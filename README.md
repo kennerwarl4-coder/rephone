@@ -21,6 +21,10 @@ Se mudar a quantidade de fichas ou de capítulos, atualize também o `<title>` e
 | `js/main.js` | Comportamento da página |
 | `assets/`, `fonts/` | Imagens e fontes |
 
+## Trocar uma imagem
+
+Cada imagem tem versões leves em AVIF (`nome-360.avif`, `nome-640.avif` etc.) e um `.webp` de reserva para navegadores antigos. Trocar só o `.webp` não muda o que a maioria das pessoas vê: gere também as versões AVIF com os mesmos nomes e larguras.
+
 ## Antes de publicar
 
 - Preencher os links de checkout e o contato de suporte em `js/config.js`.
