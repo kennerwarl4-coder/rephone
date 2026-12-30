@@ -1,0 +1,8 @@
+# Material de trabalho: versões antigas, originais e referências
+fontes/
+IMAGENS.md
+
+.vercel/
+.env*
+.DS_Store
+Thumbs.db

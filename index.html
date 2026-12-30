@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conserta Celular | Manual e +300 fichas ilustradas de reparo</title>
+  <meta name="description" content="Aprenda a consertar celular com um manual de 100 capítulos e fichas ilustradas em PDF, para quem está começando do zero. Pagamento único.">
+  <meta name="theme-color" content="#FFC933">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Conserta Celular">
+  <meta property="og:title" content="1 manual e +300 fichas para aprender a consertar celular">
+  <meta property="og:description" content="O manual ensina do zero. As fichas mostram cada reparo passo a passo. Tudo em PDF.">
+  <!-- Ao definir o domínio, troque pelo endereço completo: https://seudominio/assets/og.jpg -->
+  <meta property="og:image" content="assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="fonts/lilita-one.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<svg class="simbolos" aria-hidden="true" focusable="false">
+  <symbol id="i-sim" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="square"/></symbol>
+  <symbol id="i-nao" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="square"/></symbol>
+</svg>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<main id="conteudo">
+
+  <!-- 01. HERO -->
+  <section class="heroi circuito" aria-labelledby="t-heroi">
+    <div class="caixa heroi__grade">
+      <div class="heroi__texto">
+        <p class="etiqueta">Manual + fichas em PDF <i>•</i> Pagamento único<span> <i>•</i> Acesso digital</span></p>
+        <h1 id="t-heroi">Aprenda a consertar celular com <mark class="m-marinho"><span class="junto">1 manual</span> e +<span data-cfg="fichasCompleto">300</span> fichas ilustradas</mark>, mesmo sem <mark class="m-branco">nunca ter aberto um</mark>.</h1>
+        <p class="heroi__sub">O manual ensina do zero, em <span data-cfg="capitulos">100</span> capítulos. As fichas mostram cada reparo passo a passo, na hora de consertar.</p>
+      </div>
+
+      <div class="heroi__mockup midia">
+        <img src="assets/mockup-principal.webp" width="1080" height="810" fetchpriority="high"
+             alt="Manual Conserta Celular em amarelo e azul-marinho, com um celular mostrando uma ficha de reparo, um smartphone desmontado e ferramentas de precisão">
+      </div>
+
+      <div class="heroi__compra">
+        <p class="preco-etiqueta"><span>A partir de</span> <strong data-cfg="precoEssencial">R$ 14,90</strong></p>
+        <a class="botao" href="#oferta">Quero o manual e as fichas</a>
+        <p class="nota">Essencial com +<span data-cfg="fichasEssencial">100</span> fichas • Completo com +<span data-cfg="fichasCompleto">300</span></p>
+        <p class="nota nota--fina">Pagamento único<span data-garantia hidden> • Garantia nos dois planos</span></p>
+        <ul class="rapidos">
+          <li><svg><use href="#i-sim"/></svg><span><span data-cfg="capitulos">100</span> capítulos no manual</span></li>
+          <li><svg><use href="#i-sim"/></svg><span>+<span data-cfg="fichasCompleto">300</span> fichas ilustradas</span></li>
+          <li><svg><use href="#i-sim"/></svg>Samsung e Motorola</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02. FAIXA DE REPAROS -->
+  <section class="faixa" aria-label="Tipos de reparo abordados">
+    <div class="faixa__trilho">
+    <ul>
+      <li>
+        <img src="assets/faixa-tela.webp" width="152" height="240" alt="">
+        <span>Tela quebrada</span>
+      </li>
+      <li>
+        <img src="assets/faixa-bateria.webp" width="132" height="240" alt="">
+        <span>Bateria</span>
+      </li>
+      <li>
+        <img src="assets/faixa-conector.webp" width="264" height="233" alt="">
+        <span>Conector de carga</span>
+      </li>
+      <li>
+        <img src="assets/faixa-alto-falante.webp" width="264" height="207" alt="">
+        <span>Alto-falante</span>
+      </li>
+      <li>
+        <img src="assets/faixa-camera.webp" width="221" height="240" alt="">
+        <span>Câmera</span>
+      </li>
+      <li>
+        <img src="assets/faixa-botoes.webp" width="111" height="240" alt="">
+        <span>Botões</span>
+      </li>
+    </ul>
+    </div>
+  </section>
+
+  <!-- 03. IDENTIFICAÇÃO DO PROBLEMA -->
+  <section class="secao" aria-labelledby="t-problema">
+    <div class="caixa media centro">
+      <h2 id="t-problema">Você quer aprender a consertar celulares, mas <mark class="m-amarelo">não sabe nem por onde começar?</mark></h2>
+      <p class="abre">São dezenas de vídeos e termos técnicos. E nem sempre dá para saber se <strong>aquela peça está mesmo com defeito</strong>.</p>
+      <ul class="duvidas" aria-label="Dúvidas de quem vai fazer o primeiro conserto">
+        <li>Qual é o defeito?</li>
+        <li>Que peça comprar?</li>
+        <li>Que ferramentas usar?</li>
+        <li>A peça é compatível?</li>
+        <li>O reparo resolveu?</li>
+      </ul>
+      <p class="virada">O <strong>Conserta Celular</strong> organiza esse caminho com um manual e fichas de reparo.</p>
+    </div>
+  </section>
+
+  <!-- 03B. MANUAL + FICHAS -->
+  <section class="secao amarelo circuito" aria-labelledby="t-dupla">
+    <div class="caixa media centro">
+      <h2 id="t-dupla">O manual ensina. <mark class="m-marinho m-inteiro">A ficha guia o conserto.</mark></h2>
+      <p class="abre">Um completa o outro: primeiro você entende, depois abre a ficha e segue os desenhos.</p>
+      <ul class="dupla">
+        <li class="dupla__manual"><h3>Manual de conserto</h3><p class="dupla__numero"><b><span data-cfg="capitulos">100</span></b> capítulos</p><p><strong>Para aprender:</strong> como o celular funciona, as peças, as ferramentas e o diagnóstico.</p></li>
+        <li class="dupla__ficha"><h3>Fichas ilustradas</h3><p class="dupla__numero"><b>+<span data-cfg="fichasCompleto">300</span></b> fichas</p><p><strong>Para consultar:</strong> a peça, as ferramentas e o passo a passo de cada reparo.</p></li>
+      </ul>
+      <p class="miudo">+<span data-cfg="fichasCompleto">300</span> fichas no Plano Completo. O Essencial vem com +<span data-cfg="fichasEssencial">100</span>.</p>
+    </div>
+  </section>
+
+  <!-- 04. PARA QUEM É -->
+  <section class="secao cinza" aria-labelledby="t-publico">
+    <div class="caixa">
+      <h2 id="t-publico" class="centro">Para quem é o material</h2>
+      <ul class="publico">
+        <li>
+          <div class="midia"><img src="assets/publico-iniciante.webp" width="720" height="540" loading="lazy" alt="Mulher em casa observando as peças de um celular aberto"></div>
+          <h3>Começa do zero</h3>
+          <p>Ainda não conhece as ferramentas nem as peças.</p>
+        </li>
+        <li>
+          <div class="midia"><img src="assets/publico-renda-extra.webp" width="720" height="540" loading="lazy" alt="Homem usando uma chave de precisão em um celular na mesa da cozinha"></div>
+          <h3>Busca renda extra</h3>
+          <p>Quer uma habilidade para prestar pequenos serviços.</p>
+        </li>
+        <li>
+          <div class="midia"><img src="assets/publico-assistencia-casa.webp" width="720" height="540" loading="lazy" alt="Homem trabalhando em uma pequena bancada de manutenção no quarto"></div>
+          <h3>Quer atender em casa</h3>
+          <p>Precisa montar a bancada e começar pelo básico.</p>
+        </li>
+        <li>
+          <div class="midia"><img src="assets/publico-reparos.webp" width="720" height="540" loading="lazy" alt="Mulher consertando um celular enquanto consulta um tablet"></div>
+          <h3>Já faz reparos</h3>
+          <p>Quer fichas à mão para consultar na bancada.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 05. MECANISMO ÚNICO -->
+  <section class="secao azul circuito circuito--claro" aria-labelledby="t-metodo">
+    <div class="caixa metodo">
+      <div class="metodo__abre">
+        <h2 id="t-metodo">Antes de trocar uma peça, <mark class="m-amarelo">aprenda a descobrir o defeito.</mark></h2>
+        <p>Nem todo celular que não carrega precisa de um conector novo. O manual ensina você a pensar no problema antes de comprar a peça.</p>
+        <div class="midia moldura"><img src="assets/bancada-reparo.webp" width="800" height="600" loading="lazy" alt="Bancada com um celular aberto, peças organizadas, ferramentas e uma ficha de manutenção ao lado"></div>
+      </div>
+      <div class="metodo__passos">
+        <h3>Do defeito ao conserto</h3>
+        <ol class="trilha">
+          <li><h4>Identifique o sintoma</h4><p>No manual, entenda o que o aparelho apresenta.</p></li>
+          <li><h4>Consulte os testes</h4><p>No manual, veja as verificações iniciais.</p></li>
+          <li><h4>Abra a ficha do reparo</h4><p>Nela estão a peça, as ferramentas e os passos.</p></li>
+          <li><h4>Confira o resultado</h4><p>Faça o teste final que a ficha mostra.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06. ANTES E DEPOIS -->
+  <section class="secao" aria-labelledby="t-antes">
+    <div class="caixa">
+      <h2 id="t-antes" class="centro">O que muda quando você tem <mark class="m-amarelo">manual e fichas</mark> para consultar?</h2>
+      <div class="comparar">
+        <div class="lado lado--antes">
+          <h3>Antes</h3>
+          <div class="midia"><img src="assets/antes.webp" width="640" height="480" loading="lazy" alt="Cena ilustrativa: bancada com peças, cabos e ferramentas misturados"></div>
+          <ul class="lista">
+            <li><svg><use href="#i-nao"/></svg>Vídeos espalhados</li>
+            <li><svg><use href="#i-nao"/></svg>Dúvida nas ferramentas</li>
+            <li><svg><use href="#i-nao"/></svg>Defeito difícil de achar</li>
+            <li><svg><use href="#i-nao"/></svg>Insegurança na peça</li>
+            <li><svg><use href="#i-nao"/></svg>Sem uma sequência</li>
+          </ul>
+        </div>
+        <div class="lado lado--depois">
+          <h3>Manual e fichas</h3>
+          <div class="midia"><img src="assets/depois.webp" width="640" height="480" loading="lazy" alt="Cena ilustrativa: a mesma bancada organizada, com o manual sendo consultado"></div>
+          <ul class="lista">
+            <li><svg><use href="#i-sim"/></svg>Tudo por tipo de defeito</li>
+            <li><svg><use href="#i-sim"/></svg>Ferramentas identificadas</li>
+            <li><svg><use href="#i-sim"/></svg>Roteiro de diagnóstico</li>
+            <li><svg><use href="#i-sim"/></svg>Orientação sobre a peça</li>
+            <li><svg><use href="#i-sim"/></svg>Passos ilustrados</li>
+          </ul>
+        </div>
+      </div>
+      <p class="miudo centro">Cenário ilustrativo. Não representa o resultado de um cliente.</p>
+    </div>
+  </section>
+
+  <!-- 07. FERRAMENTAS -->
+  <section class="secao cinza" aria-labelledby="t-ferramentas">
+    <div class="caixa ferramentas">
+      <div class="ferramentas__abre">
+        <h2 id="t-ferramentas">Você não precisa começar com uma assistência técnica completa.</h2>
+        <p>O manual mostra as ferramentas certas para começar. O que você vai usar depende do modelo e do tipo de reparo.</p>
+      </div>
+      <div class="ferramentas__foto midia"><img src="assets/kit-ferramentas.webp" width="800" height="600" loading="lazy" alt="Kit de manutenção com chaves de precisão, espátulas plásticas, ventosa, pinças, organizador de parafusos, proteção antiestática e multímetro"></div>
+      <div class="ferramentas__blocos">
+        <div class="bloco bloco--sim">
+          <h3>Ferramentas para conhecer e começar</h3>
+          <ul>
+            <li>Chaves de precisão</li><li>Espátulas plásticas</li><li>Ventosa</li><li>Pinças</li><li>Organizadores de parafusos</li><li>Proteção antiestática</li><li>Multímetro</li>
+          </ul>
+        </div>
+        <div class="bloco bloco--nao">
+          <h3>Equipamentos avançados fora do escopo</h3>
+          <ul>
+            <li>Estações de soldagem avançada</li><li>Microscópios para reparos de placa</li><li>Equipamentos de reballing</li>
+          </ul>
+        </div>
+        <p><strong>O foco é a troca de componentes.</strong> Você não precisa começar estudando microssoldagem.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08. CATEGORIAS DE REPARO -->
+  <section class="secao" aria-labelledby="t-reparos">
+    <div class="caixa">
+      <h2 id="t-reparos" class="centro"><mark class="m-amarelo">6 categorias de reparos</mark> no manual e nas fichas.</h2>
+      <ul class="categorias">
+        <li>
+          <div class="midia"><img src="assets/cat-tela.webp" width="640" height="480" loading="lazy" alt="Conjunto de tela e display sendo separado de um celular"></div>
+          <div><h3>Tela e display</h3><p>Falhas de imagem, de toque e troca do conjunto.</p></div>
+        </li>
+        <li>
+          <div class="midia"><img src="assets/cat-bateria.webp" width="640" height="480" loading="lazy" alt="Bateria de celular ao lado do aparelho aberto"></div>
+          <div><h3>Bateria</h3><p>Sintomas, cuidados e troca em cada modelo.</p></div>
+        </li>
+        <li>
+          <div class="midia"><img src="assets/cat-conector.webp" width="640" height="480" loading="lazy" alt="Módulo de carregamento removível com entrada USB-C"></div>
+          <div><h3>Conector de carga</h3><p>Módulos removíveis, que trocam sem solda.</p></div>
+        </li>
+        <li>
+          <div class="midia"><img src="assets/cat-alto-falante.webp" width="640" height="480" loading="lazy" alt="Módulo de alto-falante de celular segurado por uma pinça"></div>
+          <div><h3>Alto-falantes</h3><p>Problemas de áudio e troca do módulo.</p></div>
+        </li>
+        <li>
+          <div class="midia"><img src="assets/cat-camera.webp" width="640" height="480" loading="lazy" alt="Módulo de câmera traseira fora do celular"></div>
+          <div><h3>Câmeras</h3><p>Principais defeitos e troca do módulo.</p></div>
+        </li>
+        <li>
+          <div class="midia"><img src="assets/cat-botoes.webp" width="640" height="480" loading="lazy" alt="Cabo flexível dos botões de energia e volume na lateral de um celular"></div>
+          <div><h3>Botões</h3><p>Falhas nos botões de energia e volume.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 09. DEMONSTRAÇÃO DO MATERIAL -->
+  <section class="secao amarelo circuito" aria-labelledby="t-ficha">
+    <div class="caixa demo">
+      <h2 id="t-ficha">Veja uma das <mark class="m-marinho junto">+<span data-cfg="fichasCompleto">300</span> fichas</mark> por dentro.</h2>
+      <figure class="demo__ficha">
+        <a href="assets/ficha-reparo-ampliada.webp" data-ampliar aria-haspopup="dialog">
+          <span class="midia"><img src="assets/ficha-reparo.webp" width="860" height="1255" loading="lazy" alt="Ficha de reparo de exemplo: troca do módulo de carga do Moto G 5G (2022), sem solda. Mostra a peça, as ferramentas, o preparo do aparelho, seis passos ilustrados e os cuidados"></span>
+          <span class="demo__lupa">Ampliar a ficha</span>
+        </a>
+        <figcaption>Exemplo: troca do módulo de carga no Moto G 5G (2022).</figcaption>
+      </figure>
+      <div class="demo__texto">
+        <h3>O que você encontra em cada ficha:</h3>
+        <ul class="lista lista--grande">
+          <li><svg><use href="#i-sim"/></svg>A peça do reparo</li>
+          <li><svg><use href="#i-sim"/></svg>Preparo do aparelho</li>
+          <li><svg><use href="#i-sim"/></svg>Lista de ferramentas</li>
+          <li><svg><use href="#i-sim"/></svg>Passo a passo numerado</li>
+          <li><svg><use href="#i-sim"/></svg>Desenho de cada etapa</li>
+          <li><svg><use href="#i-sim"/></svg>Cuidados e teste final</li>
+        </ul>
+        <p>Estudou no manual, é só abrir a ficha e seguir: no celular, no computador ou impressa.</p>
+        <a class="botao" href="#oferta">Quero as fichas e o manual</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. CONTEÚDO PROGRAMÁTICO -->
+  <section class="secao" aria-labelledby="t-conteudo">
+    <div class="caixa">
+      <h2 id="t-conteudo" class="centro">O que você vai aprender no manual.</h2>
+      <p class="centro abre">São <strong><span data-cfg="capitulos">100</span> capítulos</strong>. Estes são os principais temas, e as fichas levam os reparos para a prática.</p>
+      <div class="conteudo">
+        <div class="conteudo__grupo">
+          <h3>Fundamentos</h3>
+          <ul>
+            <li>Estrutura de um celular</li>
+            <li>Ferramentas e organização da bancada</li>
+            <li>Identificação de componentes</li>
+            <li>Diagnóstico e compatibilidade de peças</li>
+            <li>Cuidados antes de abrir um aparelho</li>
+          </ul>
+        </div>
+        <div class="conteudo__grupo">
+          <h3>Reparos básicos</h3>
+          <ul>
+            <li>Telas e displays</li>
+            <li>Baterias</li>
+            <li>Módulos de carregamento</li>
+            <li>Câmeras</li>
+            <li>Alto-falantes</li>
+            <li>Botões e componentes flexíveis</li>
+          </ul>
+        </div>
+        <div class="conteudo__grupo">
+          <h3>Verificação e organização</h3>
+          <ul>
+            <li>Testes após o reparo</li>
+            <li>Quando procurar assistência especializada</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. BÔNUS -->
+  <section class="secao marinho" aria-labelledby="t-bonus">
+    <div class="caixa">
+      <h2 id="t-bonus" class="centro">Além do manual e das fichas, receba <span class="t-amarelo">5 materiais para ajudar você a começar.</span></h2>
+      <p class="centro bonus__aviso">Os cinco bônus fazem parte do <strong>Plano Completo</strong>.</p>
+      <ul class="bonus">
+        <li>
+          <div class="midia"><img src="assets/bonus-ferramentas.webp" width="480" height="480" loading="lazy" alt="Capa do Guia de Ferramentas Essenciais"></div>
+          <div><span class="selo">Bônus 1</span><h3>Guia de Ferramentas Essenciais</h3><p>Para que serve cada uma e como escolher.</p></div>
+        </li>
+        <li>
+          <div class="midia"><img src="assets/bonus-componentes.webp" width="480" height="480" loading="lazy" alt="Capa do Guia Ilustrado de Componentes"></div>
+          <div><span class="selo">Bônus 2</span><h3>Guia Ilustrado de Componentes</h3><p>As principais peças internas, em imagens.</p></div>
+        </li>
+        <li>
+          <div class="midia"><img src="assets/bonus-fornecedores.webp" width="480" height="480" loading="lazy" alt="Capa do Guia de Fornecedores de Peças"></div>
+          <div><span class="selo">Bônus 3</span><h3>Guia de Fornecedores de Peças</h3><p>Como avaliar fornecedores e compatibilidade.</p></div>
+        </li>
+        <li>
+          <div class="midia"><img src="assets/bonus-assistencia.webp" width="480" height="480" loading="lazy" alt="Capa do Manual de Assistência em Casa"></div>
+          <div><span class="selo">Bônus 4</span><h3>Manual de Assistência em Casa</h3><p>Como organizar o espaço e a bancada.</p></div>
+        </li>
+        <li>
+          <div class="midia"><img src="assets/bonus-divulgacao.webp" width="480" height="480" loading="lazy" alt="Capa do Guia de Divulgação de Serviços"></div>
+          <div><span class="selo">Bônus 5</span><h3>Guia de Divulgação de Serviços</h3><p>Modelos para divulgar e começar a atender.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 13. OBJEÇÕES -->
+  <section class="secao" aria-labelledby="t-objecoes">
+    <div class="caixa">
+      <h2 id="t-objecoes" class="centro">Talvez você esteja pensando...</h2>
+      <ul class="objecoes">
+        <li><h3>“Nunca abri um celular.”</h3><p><svg><use href="#i-sim"/></svg>O manual começa do zero e a ficha mostra cada etapa em desenho.</p></li>
+        <li><h3>“Tem vídeo grátis na internet.”</h3><p><svg><use href="#i-sim"/></svg>Aqui está tudo reunido: manual para aprender, ficha para consultar.</p></li>
+        <li><h3>“Não sei identificar a peça.”</h3><p><svg><use href="#i-sim"/></svg>O manual explica os componentes e a ficha mostra a peça.</p></li>
+        <li><h3>“Não tenho as ferramentas.”</h3><p><svg><use href="#i-sim"/></svg>O manual explica as básicas e a ficha lista as de cada reparo.</p></li>
+        <li><h3>“Tenho medo de comprar a peça errada.”</h3><p><svg><use href="#i-sim"/></svg>O manual orienta sobre diagnóstico e compatibilidade.</p></li>
+        <li><h3>“Quero começar em casa.”</h3><p><svg><use href="#i-sim"/></svg>O Plano Completo traz um guia de organização e atendimento.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 14. OFERTA -->
+  <section class="secao amarelo circuito" id="oferta" aria-labelledby="t-oferta">
+    <div class="caixa">
+      <h2 id="t-oferta" class="centro">Escolha como você quer começar.</h2>
+      <p class="centro abre">Os dois planos têm manual e fichas. <span class="junto">O Completo</span> vem com +<span data-cfg="fichasCompleto">300</span> fichas e 5 bônus.</p>
+      <div class="planos">
+
+        <article class="plano" aria-labelledby="t-essencial">
+          <p class="plano__nome" id="t-essencial">Plano Essencial</p>
+          <div class="midia"><img src="assets/mockup-essencial.webp" width="1080" height="810" loading="lazy" alt="Manual Conserta Celular com as fichas de reparo do Plano Essencial"></div>
+          <h3>Para começar a consertar</h3>
+          <ul class="lista">
+            <li><svg><use href="#i-sim"/></svg><span><strong>Manual de conserto em PDF</strong> com <span data-cfg="capitulos">100</span> capítulos</span></li>
+            <li><svg><use href="#i-sim"/></svg><span><strong>+<span data-cfg="fichasEssencial">100</span> fichas ilustradas</strong> de reparos básicos</span></li>
+            <li><svg><use href="#i-sim"/></svg><span><strong>Samsung e Motorola</strong></span></li>
+            <li data-garantia hidden><svg><use href="#i-sim"/></svg><span><strong>Garantia de <span data-cfg="garantiaEssencial">7</span> dias</strong></span></li>
+            <li class="fora"><svg><use href="#i-nao"/></svg><span><span class="so-leitor">Não inclui: </span>+<span data-cfg="fichasExtras">200</span> fichas extras (+<span data-cfg="fichasCompleto">300</span> no total)</span></li>
+            <li class="fora"><svg><use href="#i-nao"/></svg><span><span class="so-leitor">Não inclui: </span>Guia ampliado de diagnóstico</span></li>
+            <li class="fora"><svg><use href="#i-nao"/></svg><span><span class="so-leitor">Não inclui: </span>3 guias: ferramentas, componentes e fornecedores</span></li>
+            <li class="fora"><svg><use href="#i-nao"/></svg><span><span class="so-leitor">Não inclui: </span>Manual de assistência em casa</span></li>
+            <li class="fora"><svg><use href="#i-nao"/></svg><span><span class="so-leitor">Não inclui: </span>Guia de divulgação</span></li>
+          </ul>
+          <div class="plano__pe">
+            <p class="preco__antes">Por apenas</p>
+            <p class="preco" data-preco="essencial"><small>R$</small> <b data-inteiro>14</b><small data-centavos>,90</small></p>
+            <p class="preco__nota">pagamento único · material digital</p>
+            <a class="botao" href="#oferta" data-checkout="essencial">Quero o Essencial</a>
+          </div>
+        </article>
+
+        <article class="plano plano--completo" id="plano-completo" aria-labelledby="t-completo">
+          <p class="plano__selo">Recomendado</p>
+          <p class="plano__nome" id="t-completo">Plano Completo</p>
+          <div class="midia"><img src="assets/mockup-completo.webp" width="1080" height="810" loading="lazy" alt="Manual Conserta Celular com fichas adicionais, ferramentas e os cinco materiais complementares do Plano Completo"></div>
+          <h3>Para aprender e atender</h3>
+          <ul class="lista">
+            <li><svg><use href="#i-sim"/></svg><span><strong>Manual de conserto em PDF</strong> com <span data-cfg="capitulos">100</span> capítulos</span></li>
+            <li><svg><use href="#i-sim"/></svg><span><strong>+<span data-cfg="fichasCompleto">300</span> fichas ilustradas</strong>, incluindo todas do Essencial</span></li>
+            <li><svg><use href="#i-sim"/></svg><span><strong>Samsung e Motorola</strong></span></li>
+            <li><svg><use href="#i-sim"/></svg><span><strong>Guia ampliado</strong> de diagnóstico</span></li>
+            <li><svg><use href="#i-sim"/></svg><span><strong>3 guias:</strong> ferramentas, componentes e fornecedores</span></li>
+            <li><svg><use href="#i-sim"/></svg><span><strong>Manual de assistência</strong> em casa</span></li>
+            <li><svg><use href="#i-sim"/></svg><span><strong>Guia de divulgação</strong> dos seus serviços</span></li>
+            <li data-garantia hidden><svg><use href="#i-sim"/></svg><span><strong>Garantia de <span data-cfg="garantiaCompleto">30</span> dias</strong></span></li>
+          </ul>
+          <div class="plano__pe">
+            <p class="preco__antes">Por apenas</p>
+            <p class="preco" data-preco="completo"><small>R$</small> <b data-inteiro>29</b><small data-centavos>,90</small></p>
+            <p class="preco__nota">pagamento único · diferença de só <span class="junto" data-cfg="diferenca">R$ 15</span> para levar tudo</p>
+            <a class="botao" href="#oferta" data-checkout="completo">Quero o Completo</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 15. GARANTIA: aparece quando garantia.confirmada = true em js/config.js -->
+  <section class="secao" aria-labelledby="t-garantia" data-garantia hidden>
+    <div class="caixa media garantia">
+      <p class="garantia__selo" aria-hidden="true"><b data-cfg="garantiaCompleto">30</b>dias</p>
+      <div>
+        <h2 id="t-garantia"><span data-cfg="garantiaCompleto">30</span> dias de garantia.</h2>
+        <p>Acesse o manual, as fichas e os bônus e veja se o material faz sentido para você. Se não ficar satisfeito, peça o reembolso dentro do prazo.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 16. PERGUNTAS FREQUENTES -->
+  <section class="secao cinza" aria-labelledby="t-faq">
+    <div class="caixa media">
+      <h2 id="t-faq" class="centro">Perguntas frequentes</h2>
+      <div class="faq">
+        <details open><summary>Preciso ter experiência?</summary><p>Não. O manual começa pelos fundamentos, com ferramentas, componentes e diagnóstico inicial, e as fichas mostram os reparos passo a passo. A prática responsável continua sendo necessária.</p></details>
+        <details><summary>Qual a diferença entre o manual e as fichas?</summary><p>O manual é para aprender: explica o celular, as peças, as ferramentas e o diagnóstico em <span data-cfg="capitulos">100</span> capítulos. As fichas são para consultar durante o reparo: cada uma mostra a peça, as ferramentas e os passos em desenho. Os dois planos trazem o manual e as fichas.</p></details>
+        <details><summary>Preciso saber soldar?</summary><p>Não para os procedimentos básicos abordados. O conteúdo não inclui microssoldagem nem reparos avançados de placa.</p></details>
+        <details><summary>Quais marcas o material aborda?</summary><p>Inicialmente, modelos selecionados Samsung e Motorola.</p></details>
+        <details><summary>O material serve para qualquer modelo?</summary><p>Não. Procedimentos e compatibilidade variam. Consulte sempre as orientações do modelo correspondente.</p></details>
+        <details><summary>Preciso comprar muitas ferramentas?</summary><p>As ferramentas dependem dos reparos. O material apresenta os instrumentos utilizados, e o Plano Completo inclui um guia complementar.</p></details>
+        <details><summary>Posso aprender para trabalhar em casa?</summary><p>O material apresenta os fundamentos e reparos básicos. O Plano Completo também inclui orientações sobre organização e divulgação de uma assistência em casa.</p></details>
+        <details><summary>O material ensina desbloqueio de celulares?</summary><p>Não. O foco é a manutenção física básica de componentes.</p></details>
+        <details><summary>Recebo um produto físico?</summary><p>Não. O produto é digital, em PDF.</p></details>
+        <details><summary>Posso acessar pelo celular?</summary><p>Sim. O material pode ser consultado em dispositivos compatíveis com PDF.</p></details>
+        <details><summary>Existe mensalidade?</summary><p>Não. Os dois planos possuem pagamento único.</p></details>
+        <details><summary>Qual a diferença entre os planos?</summary><p>Os dois trazem o manual de conserto com <span data-cfg="capitulos">100</span> capítulos. O Essencial vem com mais de <span data-cfg="fichasEssencial">100</span> fichas ilustradas. O Completo vem com mais de <span data-cfg="fichasCompleto">300</span>, além do diagnóstico ampliado e de cinco materiais complementares.<span data-garantia hidden> A garantia é de <span data-cfg="garantiaEssencial">7</span> dias no Essencial e de <span data-cfg="garantiaCompleto">30</span> dias no Completo.</span></p></details>
+        <details><summary>Como recebo o material?</summary><p data-cfg="entrega">Após a confirmação da compra, o acesso é liberado conforme o processo de entrega configurado na plataforma de pagamento.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 17. CHAMADA FINAL -->
+  <section class="secao amarelo circuito final" aria-labelledby="t-final">
+    <div class="caixa media centro">
+      <h2 id="t-final">Seu primeiro passo na manutenção de celulares <mark class="m-marinho">começa aqui.</mark></h2>
+      <p class="abre">O manual para aprender e as fichas para consultar na hora do conserto.</p>
+      <a class="botao" href="#oferta">Quero começar agora</a>
+    </div>
+  </section>
+</main>
+
+<!-- 18. RODAPÉ -->
+<footer class="rodape">
+  <div class="caixa">
+    <p class="rodape__marca">Conserta Celular</p>
+    <p data-suporte hidden>Suporte: <a href="#"></a></p>
+    <nav aria-label="Páginas legais"><a href="termos.html">Termos de uso</a><a href="privacidade.html">Política de privacidade</a></nav>
+    <p>Material educativo independente. Não possui vínculo oficial com Samsung ou Motorola, cujos nomes são citados apenas para identificar os modelos abordados.</p>
+    <p>Os resultados dependem da prática e das condições individuais de cada pessoa.</p>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Ficha de reparo ampliada">
+  <div class="lightbox__barra">
+    <button type="button" class="lightbox__zoom" aria-pressed="false">Aproximar</button>
+    <button type="button" class="lightbox__fechar">Fechar</button>
+  </div>
+  <div class="lightbox__rolagem" tabindex="0" role="group" aria-label="Ficha ampliada, role para ver">
+    <img alt="Ficha de reparo de exemplo ampliada: troca do módulo de carga do Moto G 5G (2022)" width="1038" height="1515">
+  </div>
+</dialog>
+
+<p class="aviso" id="aviso" role="status"></p>
+</body>
+</html>
