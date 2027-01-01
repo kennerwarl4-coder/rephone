@@ -15,18 +15,19 @@
   const precoCheio = (valor) => 'R$ ' + valor.toFixed(2).replace('.', ',');
 
   const textos = {
-    fichasEssencial: C.fichas.essencial,
-    fichasCompleto: C.fichas.completo,
-    fichasExtras: C.fichas.completo - C.fichas.essencial,
+    fichas: C.conteudo.fichas,
+    paginasBonus: C.conteudo.paginasBonus,
+    modulos: C.conteudo.modulos,
+    bonus: C.conteudo.bonus,
     precoEssencial: precoCheio(C.precos.essencial),
     precoCompleto: precoCheio(C.precos.completo),
     diferenca: reais(Math.round((C.precos.completo - C.precos.essencial) * 100) / 100),
-    capitulos: C.capitulos,
     garantiaEssencial: C.garantia.dias.essencial,
     garantiaCompleto: C.garantia.dias.completo,
     entrega: C.entrega,
   };
   $$('[data-cfg]').forEach((el) => {
+    if (!(el.dataset.cfg in textos)) return;
     const valor = String(textos[el.dataset.cfg]);
     if (el.textContent !== valor) el.textContent = valor;
   });
@@ -50,7 +51,7 @@
 
   /* ---------- Parâmetros de campanha ---------- */
   const PARAMETRO = /^(utm_[a-z_]+|fbclid|gclid|ttclid|src|sck)$/i;
-  const CHAVE = 'cc_parametros';
+  const CHAVE = 'mdb_parametros';
 
   function lerParametros() {
     let salvos = {};
@@ -110,8 +111,6 @@
       'data-utmify-prevent-subids': '',
     });
   }
-  /* InitiateCheckout e Purchase são disparados pela plataforma de pagamento.
-     Não repetir aqui, para não contar em dobro. */
   function evento(nome, dados) {
     if (R.metaPixelId) window.fbq('track', nome, dados);
   }
@@ -146,15 +145,13 @@
         avisar(emDesenvolvimento
           ? 'Checkout pendente: preencha CHECKOUT_' + plano.toUpperCase() + '_URL em js/config.js.'
           : 'As compras ainda não estão abertas. Tente novamente em breve.');
-        return;
       }
     });
   });
 
-  /* ---------- Faixa de reparos em looping ---------- */
+  /* ---------- Faixa editorial em looping ---------- */
   const trilho = $('.faixa__trilho');
   if (trilho) {
-    /* As cópias são só visuais: leitor de tela lê a lista uma vez */
     const lista = trilho.firstElementChild;
     for (let i = 0; i < 3; i++) {
       const copia = lista.cloneNode(true);
@@ -164,13 +161,25 @@
     trilho.classList.add('rodando');
   }
 
-  /* ---------- Ampliação da ficha ---------- */
-  const lightbox = $('#lightbox');
-  if (lightbox) {
+  /* ---------- Carrosséis em looping (prévias e bônus) ---------- */
+  function ativarLooping(seletor) {
+    const trilho = $(seletor);
+    if (!trilho) return;
+    const lista = trilho.firstElementChild;
+    if (!lista) return;
+    const copia = lista.cloneNode(true);
+    copia.setAttribute('aria-hidden', 'true');
+    $$('a, button', copia).forEach((el) => el.setAttribute('tabindex', '-1'));
+    trilho.append(copia);
+    trilho.classList.add('rodando');
+  }
+
+  function ligarLightbox() {
+    const lightbox = $('#lightbox');
+    if (!lightbox) return;
     const imagem = $('img', lightbox);
     const rolagem = $('.lightbox__rolagem', lightbox);
     const zoom = $('.lightbox__zoom', lightbox);
-    /* x e y vão de 0 a 1 e dizem que ponto da ficha deve ficar no centro */
     const aproximar = (ligado, x = 0, y = 0) => {
       lightbox.classList.toggle('perto', ligado);
       zoom.setAttribute('aria-pressed', String(ligado));
@@ -182,25 +191,39 @@
     };
     zoom.addEventListener('click', () => aproximar(!lightbox.classList.contains('perto')));
     imagem.addEventListener('click', (e) => {
-      if (!zoom.offsetWidth) return; /* no computador a ficha já abre legível */
+      if (!zoom.offsetWidth) return;
       const area = imagem.getBoundingClientRect();
       aproximar(!lightbox.classList.contains('perto'), (e.clientX - area.left) / area.width, (e.clientY - area.top) / area.height);
     });
-    $$('[data-ampliar]').forEach((gatilho) => {
-      gatilho.addEventListener('click', (e) => {
-        e.preventDefault();
-        if (!imagem.getAttribute('src')) {
-          const leve = $('source', lightbox);
-          leve.srcset = leve.dataset.srcset;
-          imagem.src = gatilho.getAttribute('href');
-        }
-        lightbox.showModal(); /* Escape e retorno do foco são nativos do <dialog> */
-        aproximar(false);
-      });
+    document.addEventListener('click', (e) => {
+      const gatilho = e.target.closest('[data-ampliar]');
+      if (!gatilho) return;
+      e.preventDefault();
+      const destino = gatilho.getAttribute('href');
+      const imgInterna = $('img', gatilho);
+      if (imagem.getAttribute('src') !== destino) {
+        imagem.src = destino;
+      }
+      if (imgInterna && imgInterna.alt) {
+        imagem.alt = imgInterna.alt;
+      }
+      lightbox.showModal();
+      aproximar(false);
     });
     lightbox.addEventListener('click', (e) => {
       if (e.target !== imagem && e.target !== zoom) lightbox.close();
     });
+  }
+  ligarLightbox();
+
+  const iniciarLoopings = () => {
+    ativarLooping('.previa__trilho');
+    ativarLooping('.bonus__trilho');
+  };
+  if ('requestIdleCallback' in window) {
+    requestIdleCallback(iniciarLoopings, { timeout: 1200 });
+  } else {
+    setTimeout(iniciarLoopings, 200);
   }
 
   /* ---------- Imagens ainda não entregues ---------- */
@@ -215,7 +238,7 @@
     const nome = document.createElement('b');
     nome.textContent = img.getAttribute('src').split('/').pop();
     const medida = document.createElement('span');
-    medida.textContent = 'imagem pendente, ' + img.getAttribute('width') + ' × ' + img.getAttribute('height');
+    medida.textContent = 'imagem pendente · ' + img.getAttribute('width') + ' × ' + img.getAttribute('height');
     vaga.append(nome, medida);
     img.replaceWith(vaga);
   }
@@ -231,7 +254,7 @@
     if (!montarCheckout(C.checkout.completo)) itens.push('Link de checkout do Completo');
     if (!C.garantia.confirmada) itens.push('Garantia não confirmada (seção oculta)');
     if (!C.suporte.texto || !C.suporte.url) itens.push('Canal de suporte');
-    if (!C.fichas.confirmadas) itens.push('Quantidades de fichas são provisórias');
+    if (!C.conteudo.confirmado) itens.push('Quantidades de páginas são provisórias');
     if (!C.rastreamento.metaPixelId) itens.push('ID do Meta Pixel');
     if (itens.length) {
       const painel = document.createElement('details');

@@ -1,25 +1,24 @@
 /* ============================================================
-   CONFIGURAÇÃO CENTRAL — CONSERTA CELULAR
+   CONFIGURAÇÃO CENTRAL — MONTESSORI DESDE O BERÇO
    Tudo que muda no dia a dia fica aqui. Salve e recarregue a página.
    ============================================================ */
 
 /* Links de checkout. Cole o endereço completo, começando com https:// */
-const CHECKOUT_ESSENCIAL_URL = 'https://herogateway.com/c/3MNMCB3X/T8G8MA5R';
-const CHECKOUT_COMPLETO_URL = 'https://herogateway.com/c/Y83GDYG8/8TCREH95';
+const CHECKOUT_ESSENCIAL_URL = 'https://herogateway.com/c/9WV7MADZ/GJC49FJJ';
+const CHECKOUT_COMPLETO_URL = 'https://herogateway.com/c/6CCHEFYS/ZVG3QLDW';
 
 window.CONFIG = {
-  produto: 'Conserta Celular',
+  produto: 'Montessori Desde o Berço',
 
-  /* A página escreve o sinal de + antes das fichas ("+100", "+300").
-     Se mudar aqui, troque também o <title> e as descrições no topo do index.html. */
-  fichas: {
-    essencial: 100,
-    completo: 300,
-    confirmadas: true,
+  /* Escopo do material digital em PDF.
+     Se mudar algum número aqui, atualize também o <title> e as meta tags no index.html. */
+  conteudo: {
+    fichas: 120,
+    paginasBonus: 95,
+    modulos: 10,
+    bonus: 5,
+    confirmado: true,
   },
-
-  /* Capítulos do manual de conserto, igual nos dois planos. */
-  capitulos: 100,
 
   /* Preços em reais, com ponto: 14.90 */
   precos: {
@@ -35,27 +34,27 @@ window.CONFIG = {
   /* Aparece no rodapé e nas páginas legais quando os dois campos estiverem preenchidos.
      Exemplos de url: 'mailto:...' ou 'https://wa.me/55...' */
   suporte: {
-    texto: '',
-    url: '',
+    texto: 'WhatsApp (11) 96282-6656',
+    url: 'https://wa.me/5511962826656?text=Oi!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Montessori%20Desde%20o%20Ber%C3%A7o.',
   },
 
   /* Resposta da pergunta "Como recebo o material?" */
-  entrega: 'Após a confirmação da compra, o acesso é liberado conforme o processo de entrega configurado na plataforma de pagamento.',
+  entrega: 'Após a confirmação do pagamento, o acesso ao Manual Visual Interativo, às 120 fichas ilustradas e (no Plano Completo) ao App Desde o Berço e aos 5 bônus é liberado conforme o processo de entrega da plataforma de pagamento. Você pode acessar pelo celular, tablet ou computador.',
 
   /* Com "confirmada: false", a seção de garantia e as menções a ela ficam ocultas. */
   garantia: {
     confirmada: true,
     dias: {
       essencial: 7,
-      completo: 30,
+      completo: 7,
     },
   },
 
   /* Nada é carregado enquanto os campos estiverem vazios, nem quando a página é
      aberta no próprio computador (para as prévias não entrarem nos relatórios).
-     Ao trocar o pixel, troque também o número no <noscript> do index.html. */
+     Ao definir o Meta Pixel, adicione também o <noscript> no index.html. */
   rastreamento: {
-    metaPixelId: '1855322235513408',
+    metaPixelId: '',
     utmifyPixelId: '',
     /* Script de UTMs da UTMify (scripts/utms/latest.js). */
     utmifyScriptUtms: true,
